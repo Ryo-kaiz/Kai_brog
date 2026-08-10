@@ -1,8 +1,8 @@
 export const TEMPLATE_CONFIG = {
 	site: {
-		title: 'StarterBlog',
-		description: 'A starter Astro blog template.',
-		url: 'https://example.com',
+		title: 'Katabami's Blog',
+		description: 'All of Mr.Katabami',
+		url: 'https://katabami.xyz/brog',
 		basePath: '/',
 		language: 'ja',
 	},
@@ -12,8 +12,8 @@ export const TEMPLATE_CONFIG = {
 		homeLatestCount: 6,
 	},
 	feed: {
-		title: 'StarterBlog RSS',
-		description: 'Latest posts from StarterBlog.',
+		title: 'KatabamiBlog RSS',
+		description: 'Latest posts from KatabamiBlog.',
 	},
 } as const;
 
