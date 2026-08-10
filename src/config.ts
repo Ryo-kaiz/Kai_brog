@@ -1,8 +1,8 @@
 export const TEMPLATE_CONFIG = {
 	site: {
-		title: 'Katabami's Blog',
+		title: 'KatabamiBlog',
 		description: 'All of Mr.Katabami',
-		url: 'https://katabami.xyz/brog',
+		url: 'https://katabami.xyz/blog',
 		basePath: '/',
 		language: 'ja',
 	},
