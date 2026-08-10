@@ -2,7 +2,7 @@ export const TEMPLATE_CONFIG = {
 	site: {
 		title: 'KatabamiBlog',
 		description: 'All of Mr.Katabami',
-		url: 'https://katabami.xyz/blog',
+		url: 'https://example.com',
 		basePath: '/',
 		language: 'ja',
 	},
